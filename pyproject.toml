@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mus1-assembly-skeleton"
+version = "0.1.0"
+description = "Skeleton assembly plugin for MUS1"
+authors = [{ name = "MUS1 Team" }]
+requires-python = ">=3.10"
+dependencies = ["mus1>=0.0.0"]
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://github.com/mus-1/mus1-assembly-skeleton"
+
+[project.entry-points."mus1.plugins"]
+AssemblySkeleton = "mus1_assembly_skeleton.assembly:AssemblySkeleton"
+
+

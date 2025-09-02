@@ -1,0 +1,35 @@
+Metadata-Version: 2.4
+Name: mus1-assembly-skeleton
+Version: 0.1.0
+Summary: Skeleton assembly plugin for MUS1
+Author: MUS1 Team
+License: MIT
+Project-URL: Homepage, https://github.com/mus-1/mus1-assembly-skeleton
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: mus1>=0.0.0
+
+# mus1-assembly-skeleton
+
+Minimal skeleton assembly plugin for MUS1, packaged as an external plugin.
+
+Install (dev):
+
+```bash
+pip install -e /path/to/mus1-assembly-skeleton
+```
+
+Entry point:
+
+```toml
+[project.entry-points."mus1.plugins"]
+AssemblySkeleton = "mus1_assembly_skeleton.assembly:AssemblySkeleton"
+```
+
+Use via CLI:
+
+```bash
+mus1 project import-supported-3rdparty /path/to/project --list
+```
+
+
